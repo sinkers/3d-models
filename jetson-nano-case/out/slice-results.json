@@ -1,0 +1,26 @@
+[
+ {
+  "job": "nano-case-all",
+  "time": "10h 28m 30s",
+  "grams": 114.63,
+  "filament_m": 38.13
+ },
+ {
+  "job": "base",
+  "time": "6h 45m 6s",
+  "grams": 68.53,
+  "filament_m": 22.79
+ },
+ {
+  "job": "lid",
+  "time": "2h 30m 59s",
+  "grams": 31.71,
+  "filament_m": 10.55
+ },
+ {
+  "job": "din_clip",
+  "time": "1h 12m 46s",
+  "grams": 14.55,
+  "filament_m": 4.84
+ }
+]

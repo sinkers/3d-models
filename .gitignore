@@ -1,0 +1,7 @@
+# G-code is printer-specific and large: re-slice with each project's slice.py (the .3mf keeps the settings)
+*.gcode
+*.FCBak
+__pycache__/
+*.pyc
+*.log
+.DS_Store

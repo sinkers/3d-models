@@ -1,0 +1,14 @@
+[
+ {
+  "part": "din_clip",
+  "time": "40m 6s",
+  "grams": 7.98,
+  "filament_m": 2.65
+ },
+ {
+  "part": "pi_plate",
+  "time": "1h 11m 43s",
+  "grams": 14.44,
+  "filament_m": 4.8
+ }
+]
