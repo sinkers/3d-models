@@ -10,3 +10,6 @@ each end, and the screw recess open in the middle.
 
 Prints flat as modelled, no supports (the bridge only spans the strap width). Change `STRAP_W`, `STRAP_T` and the
 screw sizes at the top of `velcro_mount.py` and run `freecadcmd velcro_mount.py` for other straps.
+
+A test print fitted first time (strap slides through, screw head sits flush). `out/velcro_mount-x10-PLA.3mf` is a
+plate of 10: 2 h 10 m, 19 g of PLA.
