@@ -10,6 +10,7 @@ the hardware and print notes.
 | [`din-pi-mount`](din-pi-mount) | DIN-rail plate for Raspberry Pi 3/4/5 | DIN rail (TS35) |
 | [`esp32-mounts`](esp32-mounts) | Snap-in panel cradles for ESP32-S3 devkits and small modules | Screws to a panel |
 | [`cable-mounts`](cable-mounts) | Screw-down mount for a 12 mm velcro strap | Self-tapping screw |
+| [`rope-tidy`](rope-tidy) | Compact double rope tidy for a boat: two shock-cord loops, knots trapped behind, cord snaps into a lipped channel | One screw (#8 / M4) |
 
 ## Printing
 Sliced with the OrcaSlicer CLI for an Elegoo Neptune 3 Pro (0.4 mm nozzle). The `.3mf` files keep the slicer
